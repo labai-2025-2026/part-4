@@ -1,0 +1,36 @@
+[project]
+name = "part-4"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Michele Lombardi",email = "michele.lombardi2@unibo.it"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy (>=2.4.4,<3.0.0)",
+    "pandas (>=3.0.3,<4.0.0)",
+    "matplotlib (>=3.10.9,<4.0.0)",
+    "scikit-learn (>=1.8.0,<2.0.0)",
+    "notebook (>=7.5.6,<8.0.0)",
+    "tensorflow (>=2.21.0,<3.0.0)",
+    "pydot (>=4.0.1,<5.0.0)",
+    "xgboost (>=3.2.0,<4.0.0)",
+    "shap (>=0.51.0,<0.52.0)",
+    "seaborn (>=0.13.2,<0.14.0)",
+    "graphviz (>=0.21,<0.22)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+package-mode = false
+
+[dependency-groups]
+dev = [
+    "jupyterlab-rise (>=0.43.1,<0.44.0)",
+    "nbconvert[webpdf] (>=7.17.1,<8.0.0)"
+]

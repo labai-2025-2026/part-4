@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+notebook
+tensorflow
+pydot
+xgboost
+shap
+seaborn
+graphviz
